@@ -1,0 +1,13 @@
+# Python 编译缓存（可自动重新生成）
+__pycache__/
+*.py[cod]
+
+# 运行/安装时生成的日志与状态文件
+*.log
+install.log
+auto_extend.pid
+
+# 系统垃圾文件
+Thumbs.db
+desktop.ini
+.DS_Store

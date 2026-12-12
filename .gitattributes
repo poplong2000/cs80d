@@ -1,0 +1,9 @@
+# 关键：禁止任何换行符转换，保证 GBK 编码的 .bat 和带 BOM 的 .ps1 字节不变
+* -text
+
+# 二进制资源明确标记
+*.exe binary
+*.dll binary
+*.pyd binary
+*.zip binary
+*.pyc binary
