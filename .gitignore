@@ -11,3 +11,4 @@ auto_extend.pid
 Thumbs.db
 desktop.ini
 .DS_Store
+.api_blob_cache.json
